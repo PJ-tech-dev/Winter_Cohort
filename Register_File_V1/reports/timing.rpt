@@ -1,0 +1,53 @@
+ 
+****************************************
+Report : timing
+        -path full
+        -delay max
+        -max_paths 1
+Design : regfile
+Version: T-2022.03-SP5
+Date   : Tue Dec  8 22:38:41 2026
+****************************************
+
+Operating Conditions: tt0p78vn40c   Library: saed32rvt_tt0p78vn40c
+Wire Load Model Mode: enclosed
+
+  Startpoint: rs2[2] (input port clocked by clk)
+  Endpoint: rd2[1] (output port clocked by clk)
+  Path Group: clk
+  Path Type: max
+
+  Des/Clust/Port     Wire Load Model       Library
+  ------------------------------------------------
+  regfile            16000                 saed32rvt_tt0p78vn40c
+
+  Point                                    Incr       Path
+  -----------------------------------------------------------
+  clock clk (rise edge)                    0.00       0.00
+  clock network delay (ideal)              0.00       0.00
+  input external delay                     1.00       1.00 r
+  rs2[2] (in)                              0.00       1.00 r
+  U2609/Y (INVX4_RVT)                      0.10       1.10 f
+  U4222/Y (OR3X2_RVT)                      0.12       1.22 f
+  U5881/Y (NOR3X2_RVT)                     0.18       1.40 r
+  U7254/Y (INVX4_RVT)                      0.10       1.51 f
+  U3980/Y (OA22X2_RVT)                     0.16       1.67 f
+  U3979/Y (OA221X2_RVT)                    0.13       1.80 f
+  U3978/Y (NAND4X0_RVT)                    0.09       1.89 r
+  U3969/Y (OR2X2_RVT)                      0.09       1.98 r
+  rd2[1] (out)                             0.00       1.98 r
+  data arrival time                                   1.98
+
+  clock clk (rise edge)                   10.00      10.00
+  clock network delay (ideal)              0.00      10.00
+  clock uncertainty                       -0.20       9.80
+  output external delay                   -1.00       8.80
+  data required time                                  8.80
+  -----------------------------------------------------------
+  data required time                                  8.80
+  data arrival time                                  -1.98
+  -----------------------------------------------------------
+  slack (MET)                                         6.82
+
+
+1
