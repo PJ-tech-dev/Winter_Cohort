@@ -1,0 +1,43 @@
+
+Warning-[LNX_OS_VERUN] Unsupported Linux version
+  Linux version 'Rocky Linux release 8.10 (Green Obsidian)' is not supported 
+  on 'x86_64' officially, assuming linux compatibility by default. Set 
+  VCS_ARCH_OVERRIDE to linux or suse32 to override.
+  Please refer to release notes for information on supported platforms.
+
+Command: vcs -full64 -sverilog cla_8bit.sv cla_32bit.sv arithmetic_unit.sv logic_unit.sv \
+shift_unit.sv alu_top.sv tb/tb_alu.sv -top tb_alu -debug_access+all -o sim/simv -l \
+reports/compile.log
+                         Chronologic VCS (TM)
+         Version U-2023.03_Full64 -- Wed Dec  9 23:03:38 2026
+
+[Vendor boilerplate omitted]
+
+Parsing design file 'cla_8bit.sv'
+Parsing design file 'cla_32bit.sv'
+Parsing design file 'arithmetic_unit.sv'
+Parsing design file 'logic_unit.sv'
+Parsing design file 'shift_unit.sv'
+Parsing design file 'alu_top.sv'
+Parsing design file 'tb/tb_alu.sv'
+Top Level Modules:
+       tb_alu
+No TimeScale specified
+Starting vcs inline pass...
+
+2 modules and 0 UDP read.
+recompiling module cla_8bit
+recompiling module tb_alu
+Both modules done.
+rm -f _cuarc*.so _csrc*.so pre_vcsobj_*.so share_vcsobj_*.so
+if [ -x ../sim/simv ]; then chmod a-x ../sim/simv; fi
+g++  -o ../sim/simv      -rdynamic  -Wl,-rpath='$ORIGIN'/simv.daidir -Wl,-rpath=./simv.daidir \
+-Wl,-rpath=[tool_path]/vcs/U-2023.03/linux64/lib -L[tool_path]/vcs/U-2023.03/linux64/lib \
+-Wl,-rpath-link=./  /usr/lib64/libnuma.so.1   objs/amcQw_d.o   _11937_archive_1.so \
+SIM_l.o      rmapats_mop.o rmapats.o rmar.o rmar_nd.o  rmar_llvm_0_1.o rmar_llvm_0_0.o \
+-lvirsim -lerrorinf -lsnpsmalloc -lvfs    -lvcsnew -lsimprofile -luclinative [tool_path]/vcs/U-2023.03/linux64/lib/vcs_tls.o \
+-Wl,-whole-archive  -lvcsucli    -Wl,-no-whole-archive        _vcs_pli_stub_.o   \
+[tool_path]/vcs/U-2023.03/linux64/lib/vcs_save_restore_new.o [tool_path]/verdi/U-2023.03-SP1/share/PLI/VCS/LINUX64/pli.a \
+-ldl  -lc -lm -lpthread -ldl 
+../sim/simv up to date
+CPU time: .283 seconds to compile + .218 seconds to elab + .207 seconds to link
