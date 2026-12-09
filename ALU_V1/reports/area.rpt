@@ -1,0 +1,43 @@
+ 
+****************************************
+Report : area
+Design : alu_top
+Version: T-2022.03-SP5
+Date   : Wed Dec  9 23:18:13 2026
+****************************************
+
+Library(s) Used:
+
+    saed32rvt_tt0p78vn40c (File: [library_path]/saed32rvt_tt0p78vn40c.db)
+
+Number of ports:                          101
+Number of nets:                           770
+Number of cells:                          673
+Number of combinational cells:            672
+Number of sequential cells:                 0
+Number of macros/black boxes:               0
+Number of buf/inv:                        145
+Number of references:                      30
+
+Combinational area:               1601.107195
+Buf/Inv area:                      190.862145
+Noncombinational area:               0.000000
+Macro/Black Box area:                0.000000
+Net Interconnect area:             510.837886
+
+Total cell area:                  1601.107195
+Total area:                       2111.945081
+
+Hierarchical area distribution
+------------------------------
+
+                                  Global cell area          Local cell area
+                                  ------------------  ---------------------------- 
+Hierarchical cell                 Absolute   Percent  Combi-     Noncombi-  Black-
+                                  Total      Total    national   national   boxes   Design
+--------------------------------  ---------  -------  ---------  ---------  ------  ---------
+alu_top                           1601.1072    100.0  1601.1072     0.0000  0.0000  alu_top
+--------------------------------  ---------  -------  ---------  ---------  ------  ---------
+Total                                                 1601.1072     0.0000  0.0000
+
+1

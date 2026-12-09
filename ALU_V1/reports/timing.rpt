@@ -1,0 +1,348 @@
+ 
+****************************************
+Report : timing
+        -path full
+        -delay max
+        -max_paths 5
+Design : alu_top
+Version: T-2022.03-SP5
+Date   : Wed Dec  9 23:18:13 2026
+****************************************
+
+Operating Conditions: tt0p78vn40c   Library: saed32rvt_tt0p78vn40c
+Wire Load Model Mode: enclosed
+
+  Startpoint: alu_ctrl[0]
+              (input port)
+  Endpoint: zero (output port)
+  Path Group: default
+  Path Type: max
+
+  Des/Clust/Port     Wire Load Model       Library
+  ------------------------------------------------
+  alu_top            8000                  saed32rvt_tt0p78vn40c
+
+  Point                                    Incr       Path
+  -----------------------------------------------------------
+  input external delay                     0.00       0.00 f
+  alu_ctrl[0] (in)                         0.00       0.00 f
+  U753/Y (INVX0_RVT)                       0.04       0.04 r
+  U788/Y (NAND2X2_RVT)                     0.15       0.20 f
+  U795/Y (INVX4_RVT)                       0.20       0.39 r
+  U693/Y (INVX8_RVT)                       0.66       1.06 f
+  U913/Y (AO221X1_RVT)                     0.22       1.27 f
+  U914/Y (AND2X1_RVT)                      0.09       1.36 f
+  U915/Y (OA21X1_RVT)                      0.10       1.46 f
+  intadd_0/U26/CO (FADDX1_RVT)             0.18       1.63 f
+  intadd_0/U25/CO (FADDX1_RVT)             0.16       1.79 f
+  intadd_0/U24/CO (FADDX1_RVT)             0.16       1.95 f
+  intadd_0/U23/CO (FADDX1_RVT)             0.16       2.11 f
+  intadd_0/U22/CO (FADDX1_RVT)             0.16       2.26 f
+  intadd_0/U21/CO (FADDX1_RVT)             0.16       2.42 f
+  intadd_0/U20/CO (FADDX1_RVT)             0.16       2.58 f
+  intadd_0/U19/CO (FADDX1_RVT)             0.16       2.74 f
+  intadd_0/U18/CO (FADDX1_RVT)             0.16       2.90 f
+  intadd_0/U17/CO (FADDX1_RVT)             0.16       3.05 f
+  intadd_0/U16/CO (FADDX1_RVT)             0.16       3.21 f
+  intadd_0/U15/CO (FADDX1_RVT)             0.16       3.37 f
+  intadd_0/U14/CO (FADDX1_RVT)             0.16       3.53 f
+  intadd_0/U13/CO (FADDX1_RVT)             0.16       3.69 f
+  intadd_0/U12/CO (FADDX1_RVT)             0.16       3.84 f
+  intadd_0/U11/CO (FADDX1_RVT)             0.16       4.00 f
+  intadd_0/U10/CO (FADDX1_RVT)             0.16       4.16 f
+  intadd_0/U9/CO (FADDX1_RVT)              0.16       4.32 f
+  intadd_0/U8/CO (FADDX1_RVT)              0.16       4.48 f
+  intadd_0/U7/CO (FADDX1_RVT)              0.16       4.63 f
+  intadd_0/U6/CO (FADDX1_RVT)              0.16       4.79 f
+  intadd_0/U5/CO (FADDX1_RVT)              0.16       4.95 f
+  intadd_0/U4/CO (FADDX1_RVT)              0.16       5.11 f
+  intadd_0/U3/CO (FADDX1_RVT)              0.16       5.27 f
+  intadd_0/U2/CO (FADDX1_RVT)              0.17       5.43 f
+  U946/CO (FADDX1_RVT)                     0.17       5.60 f
+  U808/Y (AO222X1_RVT)                     0.18       5.78 f
+  U950/CO (FADDX1_RVT)                     0.15       5.93 f
+  U809/Y (AO222X1_RVT)                     0.19       6.13 f
+  U810/Y (AO222X1_RVT)                     0.18       6.30 f
+  U811/Y (AO22X1_RVT)                      0.09       6.40 f
+  U812/Y (NAND4X0_RVT)                     0.07       6.46 r
+  U858/Y (NAND4X0_RVT)                     0.10       6.56 f
+  U1098/Y (INVX0_RVT)                      0.07       6.63 r
+  U1219/Y (NAND3X0_RVT)                    0.08       6.71 f
+  U1220/Y (NOR4X0_RVT)                     0.16       6.87 r
+  zero (out)                               0.00       6.87 r
+  data arrival time                                   6.87
+
+  max_delay                               10.00      10.00
+  output external delay                    0.00      10.00
+  data required time                                 10.00
+  -----------------------------------------------------------
+  data required time                                 10.00
+  data arrival time                                  -6.87
+  -----------------------------------------------------------
+  slack (MET)                                         3.13
+
+
+  Startpoint: alu_ctrl[0]
+              (input port)
+  Endpoint: result[0] (output port)
+  Path Group: default
+  Path Type: max
+
+  Des/Clust/Port     Wire Load Model       Library
+  ------------------------------------------------
+  alu_top            8000                  saed32rvt_tt0p78vn40c
+
+  Point                                    Incr       Path
+  -----------------------------------------------------------
+  input external delay                     0.00       0.00 f
+  alu_ctrl[0] (in)                         0.00       0.00 f
+  U753/Y (INVX0_RVT)                       0.04       0.04 r
+  U788/Y (NAND2X2_RVT)                     0.15       0.20 f
+  U795/Y (INVX4_RVT)                       0.20       0.39 r
+  U693/Y (INVX8_RVT)                       0.66       1.06 f
+  U913/Y (AO221X1_RVT)                     0.22       1.27 f
+  U914/Y (AND2X1_RVT)                      0.09       1.36 f
+  U915/Y (OA21X1_RVT)                      0.10       1.46 f
+  intadd_0/U26/CO (FADDX1_RVT)             0.18       1.63 f
+  intadd_0/U25/CO (FADDX1_RVT)             0.16       1.79 f
+  intadd_0/U24/CO (FADDX1_RVT)             0.16       1.95 f
+  intadd_0/U23/CO (FADDX1_RVT)             0.16       2.11 f
+  intadd_0/U22/CO (FADDX1_RVT)             0.16       2.26 f
+  intadd_0/U21/CO (FADDX1_RVT)             0.16       2.42 f
+  intadd_0/U20/CO (FADDX1_RVT)             0.16       2.58 f
+  intadd_0/U19/CO (FADDX1_RVT)             0.16       2.74 f
+  intadd_0/U18/CO (FADDX1_RVT)             0.16       2.90 f
+  intadd_0/U17/CO (FADDX1_RVT)             0.16       3.05 f
+  intadd_0/U16/CO (FADDX1_RVT)             0.16       3.21 f
+  intadd_0/U15/CO (FADDX1_RVT)             0.16       3.37 f
+  intadd_0/U14/CO (FADDX1_RVT)             0.16       3.53 f
+  intadd_0/U13/CO (FADDX1_RVT)             0.16       3.69 f
+  intadd_0/U12/CO (FADDX1_RVT)             0.16       3.84 f
+  intadd_0/U11/CO (FADDX1_RVT)             0.16       4.00 f
+  intadd_0/U10/CO (FADDX1_RVT)             0.16       4.16 f
+  intadd_0/U9/CO (FADDX1_RVT)              0.16       4.32 f
+  intadd_0/U8/CO (FADDX1_RVT)              0.16       4.48 f
+  intadd_0/U7/CO (FADDX1_RVT)              0.16       4.63 f
+  intadd_0/U6/CO (FADDX1_RVT)              0.16       4.79 f
+  intadd_0/U5/CO (FADDX1_RVT)              0.16       4.95 f
+  intadd_0/U4/CO (FADDX1_RVT)              0.16       5.11 f
+  intadd_0/U3/CO (FADDX1_RVT)              0.16       5.27 f
+  intadd_0/U2/CO (FADDX1_RVT)              0.17       5.43 f
+  U946/CO (FADDX1_RVT)                     0.17       5.60 f
+  U808/Y (AO222X1_RVT)                     0.18       5.78 f
+  U950/CO (FADDX1_RVT)                     0.15       5.93 f
+  U809/Y (AO222X1_RVT)                     0.19       6.13 f
+  U810/Y (AO222X1_RVT)                     0.18       6.30 f
+  U811/Y (AO22X1_RVT)                      0.09       6.40 f
+  U812/Y (NAND4X0_RVT)                     0.07       6.46 r
+  U858/Y (NAND4X0_RVT)                     0.10       6.56 f
+  result[0] (out)                          0.00       6.56 f
+  data arrival time                                   6.56
+
+  max_delay                               10.00      10.00
+  output external delay                    0.00      10.00
+  data required time                                 10.00
+  -----------------------------------------------------------
+  data required time                                 10.00
+  data arrival time                                  -6.56
+  -----------------------------------------------------------
+  slack (MET)                                         3.44
+
+
+  Startpoint: alu_ctrl[0]
+              (input port)
+  Endpoint: result[31] (output port)
+  Path Group: default
+  Path Type: max
+
+  Des/Clust/Port     Wire Load Model       Library
+  ------------------------------------------------
+  alu_top            8000                  saed32rvt_tt0p78vn40c
+
+  Point                                    Incr       Path
+  -----------------------------------------------------------
+  input external delay                     0.00       0.00 f
+  alu_ctrl[0] (in)                         0.00       0.00 f
+  U753/Y (INVX0_RVT)                       0.04       0.04 r
+  U788/Y (NAND2X2_RVT)                     0.15       0.20 f
+  U795/Y (INVX4_RVT)                       0.20       0.39 r
+  U693/Y (INVX8_RVT)                       0.66       1.06 f
+  U913/Y (AO221X1_RVT)                     0.22       1.27 f
+  U914/Y (AND2X1_RVT)                      0.09       1.36 f
+  U915/Y (OA21X1_RVT)                      0.10       1.46 f
+  intadd_0/U26/CO (FADDX1_RVT)             0.18       1.63 f
+  intadd_0/U25/CO (FADDX1_RVT)             0.16       1.79 f
+  intadd_0/U24/CO (FADDX1_RVT)             0.16       1.95 f
+  intadd_0/U23/CO (FADDX1_RVT)             0.16       2.11 f
+  intadd_0/U22/CO (FADDX1_RVT)             0.16       2.26 f
+  intadd_0/U21/CO (FADDX1_RVT)             0.16       2.42 f
+  intadd_0/U20/CO (FADDX1_RVT)             0.16       2.58 f
+  intadd_0/U19/CO (FADDX1_RVT)             0.16       2.74 f
+  intadd_0/U18/CO (FADDX1_RVT)             0.16       2.90 f
+  intadd_0/U17/CO (FADDX1_RVT)             0.16       3.05 f
+  intadd_0/U16/CO (FADDX1_RVT)             0.16       3.21 f
+  intadd_0/U15/CO (FADDX1_RVT)             0.16       3.37 f
+  intadd_0/U14/CO (FADDX1_RVT)             0.16       3.53 f
+  intadd_0/U13/CO (FADDX1_RVT)             0.16       3.69 f
+  intadd_0/U12/CO (FADDX1_RVT)             0.16       3.84 f
+  intadd_0/U11/CO (FADDX1_RVT)             0.16       4.00 f
+  intadd_0/U10/CO (FADDX1_RVT)             0.16       4.16 f
+  intadd_0/U9/CO (FADDX1_RVT)              0.16       4.32 f
+  intadd_0/U8/CO (FADDX1_RVT)              0.16       4.48 f
+  intadd_0/U7/CO (FADDX1_RVT)              0.16       4.63 f
+  intadd_0/U6/CO (FADDX1_RVT)              0.16       4.79 f
+  intadd_0/U5/CO (FADDX1_RVT)              0.16       4.95 f
+  intadd_0/U4/CO (FADDX1_RVT)              0.16       5.11 f
+  intadd_0/U3/CO (FADDX1_RVT)              0.16       5.27 f
+  intadd_0/U2/CO (FADDX1_RVT)              0.17       5.43 f
+  U946/CO (FADDX1_RVT)                     0.17       5.60 f
+  U808/Y (AO222X1_RVT)                     0.18       5.78 f
+  U950/CO (FADDX1_RVT)                     0.15       5.93 f
+  U809/Y (AO222X1_RVT)                     0.19       6.13 f
+  U784/Y (INVX0_RVT)                       0.06       6.19 r
+  U863/Y (AO221X1_RVT)                     0.12       6.31 r
+  U865/Y (NAND4X0_RVT)                     0.10       6.41 f
+  result[31] (out)                         0.00       6.41 f
+  data arrival time                                   6.41
+
+  max_delay                               10.00      10.00
+  output external delay                    0.00      10.00
+  data required time                                 10.00
+  -----------------------------------------------------------
+  data required time                                 10.00
+  data arrival time                                  -6.41
+  -----------------------------------------------------------
+  slack (MET)                                         3.59
+
+
+  Startpoint: alu_ctrl[0]
+              (input port)
+  Endpoint: result[30] (output port)
+  Path Group: default
+  Path Type: max
+
+  Des/Clust/Port     Wire Load Model       Library
+  ------------------------------------------------
+  alu_top            8000                  saed32rvt_tt0p78vn40c
+
+  Point                                    Incr       Path
+  -----------------------------------------------------------
+  input external delay                     0.00       0.00 f
+  alu_ctrl[0] (in)                         0.00       0.00 f
+  U753/Y (INVX0_RVT)                       0.04       0.04 r
+  U788/Y (NAND2X2_RVT)                     0.15       0.20 f
+  U795/Y (INVX4_RVT)                       0.20       0.39 r
+  U693/Y (INVX8_RVT)                       0.66       1.06 f
+  U913/Y (AO221X1_RVT)                     0.22       1.27 f
+  U914/Y (AND2X1_RVT)                      0.09       1.36 f
+  U915/Y (OA21X1_RVT)                      0.10       1.46 f
+  intadd_0/U26/CO (FADDX1_RVT)             0.18       1.63 f
+  intadd_0/U25/CO (FADDX1_RVT)             0.16       1.79 f
+  intadd_0/U24/CO (FADDX1_RVT)             0.16       1.95 f
+  intadd_0/U23/CO (FADDX1_RVT)             0.16       2.11 f
+  intadd_0/U22/CO (FADDX1_RVT)             0.16       2.26 f
+  intadd_0/U21/CO (FADDX1_RVT)             0.16       2.42 f
+  intadd_0/U20/CO (FADDX1_RVT)             0.16       2.58 f
+  intadd_0/U19/CO (FADDX1_RVT)             0.16       2.74 f
+  intadd_0/U18/CO (FADDX1_RVT)             0.16       2.90 f
+  intadd_0/U17/CO (FADDX1_RVT)             0.16       3.05 f
+  intadd_0/U16/CO (FADDX1_RVT)             0.16       3.21 f
+  intadd_0/U15/CO (FADDX1_RVT)             0.16       3.37 f
+  intadd_0/U14/CO (FADDX1_RVT)             0.16       3.53 f
+  intadd_0/U13/CO (FADDX1_RVT)             0.16       3.69 f
+  intadd_0/U12/CO (FADDX1_RVT)             0.16       3.84 f
+  intadd_0/U11/CO (FADDX1_RVT)             0.16       4.00 f
+  intadd_0/U10/CO (FADDX1_RVT)             0.16       4.16 f
+  intadd_0/U9/CO (FADDX1_RVT)              0.16       4.32 f
+  intadd_0/U8/CO (FADDX1_RVT)              0.16       4.48 f
+  intadd_0/U7/CO (FADDX1_RVT)              0.16       4.63 f
+  intadd_0/U6/CO (FADDX1_RVT)              0.16       4.79 f
+  intadd_0/U5/CO (FADDX1_RVT)              0.16       4.95 f
+  intadd_0/U4/CO (FADDX1_RVT)              0.16       5.11 f
+  intadd_0/U3/CO (FADDX1_RVT)              0.16       5.27 f
+  intadd_0/U2/CO (FADDX1_RVT)              0.17       5.43 f
+  U803/Y (OAI222X1_RVT)                    0.20       5.63 r
+  U947/CO (FADDX1_RVT)                     0.14       5.77 r
+  U777/Y (INVX0_RVT)                       0.05       5.82 f
+  U804/Y (AO222X1_RVT)                     0.15       5.97 f
+  U871/S (FADDX1_RVT)                      0.24       6.21 r
+  U872/Y (OA22X1_RVT)                      0.10       6.31 r
+  U908/Y (NAND3X0_RVT)                     0.07       6.38 f
+  result[30] (out)                         0.00       6.38 f
+  data arrival time                                   6.38
+
+  max_delay                               10.00      10.00
+  output external delay                    0.00      10.00
+  data required time                                 10.00
+  -----------------------------------------------------------
+  data required time                                 10.00
+  data arrival time                                  -6.38
+  -----------------------------------------------------------
+  slack (MET)                                         3.62
+
+
+  Startpoint: alu_ctrl[0]
+              (input port)
+  Endpoint: result[29] (output port)
+  Path Group: default
+  Path Type: max
+
+  Des/Clust/Port     Wire Load Model       Library
+  ------------------------------------------------
+  alu_top            8000                  saed32rvt_tt0p78vn40c
+
+  Point                                    Incr       Path
+  -----------------------------------------------------------
+  input external delay                     0.00       0.00 f
+  alu_ctrl[0] (in)                         0.00       0.00 f
+  U753/Y (INVX0_RVT)                       0.04       0.04 r
+  U788/Y (NAND2X2_RVT)                     0.15       0.20 f
+  U795/Y (INVX4_RVT)                       0.20       0.39 r
+  U693/Y (INVX8_RVT)                       0.66       1.06 f
+  U913/Y (AO221X1_RVT)                     0.22       1.27 f
+  U914/Y (AND2X1_RVT)                      0.09       1.36 f
+  U915/Y (OA21X1_RVT)                      0.10       1.46 f
+  intadd_0/U26/CO (FADDX1_RVT)             0.18       1.63 f
+  intadd_0/U25/CO (FADDX1_RVT)             0.16       1.79 f
+  intadd_0/U24/CO (FADDX1_RVT)             0.16       1.95 f
+  intadd_0/U23/CO (FADDX1_RVT)             0.16       2.11 f
+  intadd_0/U22/CO (FADDX1_RVT)             0.16       2.26 f
+  intadd_0/U21/CO (FADDX1_RVT)             0.16       2.42 f
+  intadd_0/U20/CO (FADDX1_RVT)             0.16       2.58 f
+  intadd_0/U19/CO (FADDX1_RVT)             0.16       2.74 f
+  intadd_0/U18/CO (FADDX1_RVT)             0.16       2.90 f
+  intadd_0/U17/CO (FADDX1_RVT)             0.16       3.05 f
+  intadd_0/U16/CO (FADDX1_RVT)             0.16       3.21 f
+  intadd_0/U15/CO (FADDX1_RVT)             0.16       3.37 f
+  intadd_0/U14/CO (FADDX1_RVT)             0.16       3.53 f
+  intadd_0/U13/CO (FADDX1_RVT)             0.16       3.69 f
+  intadd_0/U12/CO (FADDX1_RVT)             0.16       3.84 f
+  intadd_0/U11/CO (FADDX1_RVT)             0.16       4.00 f
+  intadd_0/U10/CO (FADDX1_RVT)             0.16       4.16 f
+  intadd_0/U9/CO (FADDX1_RVT)              0.16       4.32 f
+  intadd_0/U8/CO (FADDX1_RVT)              0.16       4.48 f
+  intadd_0/U7/CO (FADDX1_RVT)              0.16       4.63 f
+  intadd_0/U6/CO (FADDX1_RVT)              0.16       4.79 f
+  intadd_0/U5/CO (FADDX1_RVT)              0.16       4.95 f
+  intadd_0/U4/CO (FADDX1_RVT)              0.16       5.11 f
+  intadd_0/U3/CO (FADDX1_RVT)              0.16       5.27 f
+  intadd_0/U2/CO (FADDX1_RVT)              0.17       5.43 f
+  U946/CO (FADDX1_RVT)                     0.17       5.60 f
+  U808/Y (AO222X1_RVT)                     0.18       5.78 f
+  U950/S (FADDX1_RVT)                      0.24       6.02 r
+  U1337/Y (OA22X1_RVT)                     0.11       6.14 r
+  U1340/Y (NAND3X0_RVT)                    0.05       6.19 f
+  result[29] (out)                         0.00       6.19 f
+  data arrival time                                   6.19
+
+  max_delay                               10.00      10.00
+  output external delay                    0.00      10.00
+  data required time                                 10.00
+  -----------------------------------------------------------
+  data required time                                 10.00
+  data arrival time                                  -6.19
+  -----------------------------------------------------------
+  slack (MET)                                         3.81
+
+
+1
