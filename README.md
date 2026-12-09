@@ -13,7 +13,7 @@ Design and optimization of a high-frequency 32-bit RV32I processor using modular
 | Module | RTL | Verification | Synthesis |
 | --- | --- | --- | --- |
 | [Register File V1](Register_File_V1/) | Implemented | Verification plan documented | Completed |
-| [ALU V1](ALU_V1/) | Implemented on lab machine | 1,112/1,112 tests passed | Completed |
+| [ALU V1](ALU_V1/) | Implemented and uploaded | 1,112/1,112 tests passed | Completed |
 | Instruction decoder, immediate generator, branch logic, PC and memory interfaces | Planned | Pending | Pending |
 | Integrated processor | Planned | Pending | Pending |
 
@@ -61,7 +61,7 @@ flowchart TD
 
 **Verification:** Synopsys VCS U-2023.03; 1,112 tests passed, zero failed (reported simulation summary). This is a test pass rate, not a measured coverage percentage.
 
-See [ALU baseline documentation](ALU_V1/README.md) and [synthesis reports](ALU_V1/reports/). The RTL and testbench are currently on the lab machine and have not yet been uploaded.
+See [ALU baseline documentation](ALU_V1/README.md) and [synthesis reports](ALU_V1/reports/). The [RTL modules](ALU_V1/rtl/) and [testbench](ALU_V1/tb/) are included.
 
 ## Tools and Technology
 
@@ -95,7 +95,7 @@ These are pre-layout synthesis results, not silicon measurements. Power depends 
 - [x] Modular ALU RTL implementation
 - [x] ALU functional verification
 - [x] ALU SAED32 baseline synthesis and PPA analysis
-- [ ] Upload ALU RTL and testbench
+- [x] Upload ALU RTL and testbench
 - [ ] Tighten ALU timing constraints and investigate carry-chain bottleneck
 - [ ] Compare proposed and conventional ALU under equivalent conditions
 - [ ] Develop remaining RV32I datapath and control modules
@@ -107,7 +107,7 @@ These are pre-layout synthesis results, not silicon measurements. Power depends 
 | Date | Milestone |
 | --- | --- |
 | 8 Dec 2026 | Register File V1 and synthesis results |
-| 9 Dec 2026 | ALU V1 verified and synthesized; baseline PPA reports committed |
+| 9 Dec 2026 | ALU V1 verified and synthesized; RTL, testbench and baseline PPA reports committed |
 
 ## Author
 
